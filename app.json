@@ -1,4 +1,19 @@
 {
   "name": "Blogger",
-  "displayName": "Blogger"
+  "expo": {
+    "name": "Blogger",
+    "slug": "blogger",
+    "extra": {
+      "eas": {
+        "projectId": "6c319528-0cfd-4b62-969c-e2ff48e94750"
+      }
+    },
+    "owner": "berekets-team",
+    "runtimeVersion": {
+      "policy": "fingerprint"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6c319528-0cfd-4b62-969c-e2ff48e94750"
+    }
+  }
 }

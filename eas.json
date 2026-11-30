@@ -1,0 +1,11 @@
+{
+  "build": {
+    "development": {
+      "distribution": "internal",
+      "channel": "development"
+    },
+    "production": {
+      "channel": "production"
+    }
+  }
+}
