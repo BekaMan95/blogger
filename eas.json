@@ -1,10 +1,16 @@
 {
   "build": {
     "development": {
+      "android": {
+        "buildType": "apk"
+      },
       "distribution": "internal",
       "channel": "development"
     },
     "production": {
+      "android": {
+        "buildType": "apk"
+      },
       "channel": "production"
     }
   }
